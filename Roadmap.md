@@ -1,22 +1,36 @@
-## First release
+イベントの募集ページを公開できるサービスはたくさんあって、DoorkeeperやConnpassなどがあります。
+どれもすばらしいサービスですが不満もあります。
+
+* 有料
+* APIが提供されていない
+* イベント後のレポートをイベントページに公開できない
+* 自分のスタイルをイベントページに適用できない
+* Privateなイベントを公開できない
+
+Shinosaka.rbではみなさんのスキルの向上と、お仕事の本番環境ではなかなか試せない最新の技術を前のめりでぶっ込める場として
+このプロダクトを立ち上げます。
+みんなが気になるものを試して、たくさん失敗して経験値を上げていきましょう。
+
+幸いメンバーに複数のコミュニティfounderがいます。既存のサービスで不満、困っていることをガンガン issueにあげてください。
+issue上で議論し、必要と判断できれば次回リリースのRoadmapに追加していきます。
+
+## Road to First release
 
 ### Feature
 
-* Authentication
+* 認証
   * OAuth
     * Github (must)
     * Twitter
     * Facebook
 
-* Community
-  * CRUD
-  * administrator management
+* コミュニティ
+  * コミュニティの作成、編集
+  * コミュニティ管理者の追加、削除
 
-* Event
-  * CRUD
-  * Publish
-  * Close
-
-* Apply to Event
+* イベント
+  * イベントの作成、編集
+  * イベントの公開、非公開
+  * イベントへの参加申込み
 
 ### Deployment
