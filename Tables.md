@@ -21,5 +21,11 @@ Table information
 |   community_id    |  integer  |   foreign_key   |
 
 # Admin
+| Column | Attribute | Option |
+|:-----------|:------------|:------------:|
+|       |    |      |
 
-# Owner 
+# Owner
+| Column | Attribute | Option |
+|:-----------|:------------|:------------:|
+|       |    |      |
