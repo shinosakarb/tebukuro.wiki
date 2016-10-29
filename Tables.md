@@ -23,9 +23,9 @@ Table information
 # Admin
 | Column | Attribute | Option |
 |:-----------|:------------|:------------:|
-|       |    |      |
+|   User_id    |  integer  |   foreign_key   |
 
 # Owner
 | Column | Attribute | Option |
 |:-----------|:------------|:------------:|
-|       |    |      |
+|    user_id   |  integer  |   foreign_key   |
