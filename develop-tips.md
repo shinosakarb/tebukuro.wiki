@@ -9,7 +9,7 @@
 3. Specify a new remote upstream repository that will be synced with the fork.
 
     ```
-    $ git remote add https://github.com/shinosakarb/tebukuro.git
+    $ git remote add upstream https://github.com/shinosakarb/tebukuro.git
     ```
 
 4. Incorporate the latest state
