@@ -19,7 +19,7 @@
     $ git rebase upstream/master
     ```
 
-5. In the　top-left of your repository page of your github, click New pull request.
+5. In the top-left of your repository page of your github, click New pull request.
 
 
 ***
