@@ -3,13 +3,13 @@
 2. Create a local clone of your fork
 
     ```
-    $ git clone https://github.com/YOUR-USERNAME/tebukuro
+    $ git clone git@github.com/YOUR-USERNAME/tebukuro
     ```
 
 3. Specify a new remote upstream repository that will be synced with the fork.
 
     ```
-    $ git remote add upstream https://github.com/shinosakarb/tebukuro.git
+    $ git remote add upstream git@github.com/shinosakarb/tebukuro.git
     ```
 
 4. Incorporate the latest state
