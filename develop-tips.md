@@ -1,5 +1,28 @@
 # How to merge pull request
+1. In the top-right corner of the page, click Fork.
+2. Create a local clone of your fork
 
+    ```
+    $ git clone https://github.com/YOUR-USERNAME/tebukuro
+    ```
+
+3. Specify a new remote upstream repository that will be synced with the fork.
+
+    ```
+    $ git remote add https://github.com/shinosakarb/tebukuro.git
+    ```
+
+4. Incorporate the latest state
+
+    ```
+    $ git fetch upstream
+    $ git merge upstream/master
+    ```
+
+5. In the　top-left of your repository page of your github, click New pull request.
+
+
+***
 
 # How to checkout pull request
 e.g. PR#11
