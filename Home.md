@@ -4,6 +4,8 @@ Welcome to the tebukuro wiki!
 
 ### [Kick off](https://github.com/shinosakarb/tebukuro/wiki/Kick-off)
 
-### [Tables](https://github.com/shinosakarb/tebukuro/wiki/Tables)
+## Docs
+* [Tables](https://github.com/shinosakarb/tebukuro/wiki/Tables)
 
-### [Setup](https://github.com/shinosakarb/tebukuro/wiki/Setup)
+## Setup
+* [For development](https://github.com/shinosakarb/tebukuro/wiki/Setup#setup-for-development)
