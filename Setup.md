@@ -20,7 +20,7 @@ $ bin/docker rake db:create
 
 #### Migrate database
 ```
-$ bin/docker db:migrate
+$ bin/docker rake db:migrate
 ```
 
 #### Stop containers
