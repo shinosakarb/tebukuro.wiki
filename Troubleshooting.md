@@ -11,7 +11,7 @@ $ docker-compose rm --all
 ```
 * Remove all images
 ```
-$ docker rm $(docker ps -a -q)
+$ docker rmi $(docker images -q)
 ```
 * Retry setup for Docker
   * [Setup for Docker](https://github.com/shinosakarb/tebukuro/wiki/Setup#on-docker)
