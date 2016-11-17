@@ -30,3 +30,11 @@ e.g. PR#11
 $ git fetch upstream pull/11/head:pull_11
 $ git checkout pull_11
 ```
+
+# Skip CI
+Add `[ci skip]` in your commit message
+
+e.g.
+```
+$ git commit -am "[ci skip] Change README"
+```
