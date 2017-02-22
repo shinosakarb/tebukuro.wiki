@@ -30,6 +30,14 @@ e.g. PR#11
 $ git fetch upstream pull/11/head:pull_11
 $ git checkout pull_11
 ```
+Add git alias to .gitconfig
+```
+[alias]
+  pr = "!f() { git fetch -fu ${2:-$(git remote |grep ^upstream || echo origin)} refs/pull/$1/head:pr/$1 && git checkout pr/$1; }; f"
+```
+```
+$ git pr 11
+```
 
 # Skip CI
 Add `[ci skip]` in your commit message
