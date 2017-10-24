@@ -40,6 +40,7 @@
 💻 Environment 
   - Frontend
     - React, Redux
+    - Next.js
     - Webpack
   - Backend
     - Rails
