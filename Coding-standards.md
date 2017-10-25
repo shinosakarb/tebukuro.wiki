@@ -18,7 +18,7 @@ this の bind が必要なケースは、アロー関数式を利用して bind 
 これによりボイラープレートと、Flow による型チェックの対象を減らせるメリットがある。
 例えば、React コンポーネントにおける以下のコードは、
 ````
-constructor(){
+constructor(props){
   super(props)
   this.onSubmitHandler = this.onSubmitHandler.bind(this)
 }
