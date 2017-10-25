@@ -31,7 +31,7 @@ onSubmitHandler(e){
 下記のように記述すること。
 
 ````
-constructor(){
+constructor(props){
   super(props)
 }
 
