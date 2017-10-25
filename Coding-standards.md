@@ -8,7 +8,7 @@
 - pages 直下には page ファイルのみ格納
 - page 以外のものは必ず directory を作成して配置 (e.g. containers/ )
 - Jest のテストは各ディレクトリの直下へ配置 (e.g. MyComponent/\__test__ )
-  - page のテストは誤ってルーティングされることを防ぐため、テストのみ pageTests ディレクトリに格納
+  - page のテストは誤ってルーティングされることを防ぐため、 pageTests ディレクトリに格納
 
 
 #### JavaScript
