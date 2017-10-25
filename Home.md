@@ -8,6 +8,7 @@ Welcome to the tebukuro wiki!
 * [Tables](https://github.com/shinosakarb/tebukuro/wiki/Tables)
 * [Develop tips](https://github.com/shinosakarb/tebukuro/wiki/Develop-tips)
 * [Troubleshooting](https://github.com/shinosakarb/tebukuro/wiki/Troubleshooting)
+* [Coding Standards](https://github.com/shinosakarb/tebukuro/wiki/Coding-standards)
 
 ## Setup
 * [For development](https://github.com/shinosakarb/tebukuro/wiki/Setup#setup-for-development)
