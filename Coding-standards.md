@@ -6,7 +6,7 @@
 
 #### ディレクトリ構成 
 - pages ディレクトリには page ファイルのみ格納
-- page 以外のものは必ず directory を作成して配置 (e.g. containers/ )
+- container、actionなど、page 以外のものは必ず別に directory を作成して配置 (e.g. containers/ )
 - Jest のテストは各ディレクトリの直下へ配置 (e.g. MyComponent/\_\_test\_\_ )
   - page のテストは誤ってルーティングされることを防ぐため、 pageTests ディレクトリに格納
 
