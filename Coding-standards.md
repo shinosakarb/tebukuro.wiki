@@ -35,7 +35,7 @@ constructor(props){
   super(props)
 }
 
-onSubmitHandler: (e) => {
+onSubmitHandler = (e) => {
   this.onSubmit()
 }
 ````
