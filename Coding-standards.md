@@ -59,4 +59,18 @@ onSubmitHandler = (e) => {
 - no-unused-expressions： `allowShortCircuit` を有効化して、短絡評価を許可
 - jsx-a11y/anchor-is-valid： `href`属性のないリンク要素`<a>`を許可（Nextjsの`<Link>`要素で使用）
 
+#### 一時的な例外の許可について
+一時的に例外を許可する必要がある場合は、以下のように必要な範囲のみ許可する：
+
+````
+/* eslint-disable-nextline */
+    // some code here...
+
+/* eslint-disable [some unnecessary rules] */
+    /*
+       some code in multiple lines...
+    */
+/* eslint-enable */
+````
+
 ## Backend
