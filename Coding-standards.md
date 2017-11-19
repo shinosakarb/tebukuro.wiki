@@ -39,5 +39,14 @@ onSubmitHandler = (e) => {
   this.onSubmit()
 }
 ````
+#### 型チェック
+フロントエンドでは、[Flow](https://flow.org/en/)による静的型チェックを行う。
+React・Reduxの各要素について厳密に型を定義するには、[flow-typed](https://github.com/flowtype/flow-typed)などを導入する必要があるが、現在のフェーズではプリミティブ型などによる簡単なチェックを行うのみとしている。
+
+型チェックに用いる定義の例：
+- ID： `number`
+- 関数：　`Function`
+- 文字列の配列： ?string[]
+- コンポーネントのプロパティ(Props)・Store の State： { id: number, name: string }
 
 ### Backend
