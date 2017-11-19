@@ -45,12 +45,13 @@ onSubmitHandler = (e) => {
 型チェックに用いる定義の例：
 - ID： `number`
 - 関数：　`Function`
-- 文字列の配列： ?string[]
-- コンポーネントのプロパティ(Props)・Store の State： { id: number, name: string }
+- 文字列の配列： `?string[]`
+- コンポーネントのプロパティ(Props)・State： `{ id: number, name: string }`
 
 
 ### 構文チェック
 [ESLint](https://eslint.org/)を用いた構文チェックを行う。原則としてESLintのルールに従ってコーディングするが、必要な場合は例外を認める。
+
 現時点で例外を認めているルールは以下の通り（カッコ内は例外的に適用した内容）：
 - semi： セミコロンの使用を許可
 - class-method-use-this： `this` を使用しないクラスのメソッドを許可
