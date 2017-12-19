@@ -63,7 +63,7 @@ onSubmitHandler = (e) => {
 一時的に例外を許可する必要がある場合は、以下のように必要な範囲のみ許可する：
 
 ````
-/* eslint-disable-nextline */
+// eslint-disable-next-line [some unnecessary rules]
     // some code here...
 
 /* eslint-disable [some unnecessary rules] */
